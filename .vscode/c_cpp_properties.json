@@ -1,0 +1,29 @@
+{
+  "configurations": [
+    {
+      "name": "hello_carla (MSVC x64)",
+      "compilerPath": "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.43.34808/bin/Hostx64/x64/cl.exe",
+      "intelliSenseMode": "windows-msvc-x64",
+      "cppStandard": "c++17",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "C:/carla/PythonAPI/carla/dependencies/include",
+        "C:/carla/PythonAPI/carla/dependencies/include/system",
+        "C:/Users/JAYARJ2/vcpkg/installed/x64-windows/include/opencv4",
+        "C:/carla/Build/eigen-install/include",
+        "C:/cpp_libs/qpOASES/include"
+      ],
+      "defines": [
+        "WIN32",
+        "_WINDOWS",
+        "NDEBUG",
+        "_WIN32_WINNT=0x0600",
+        "HAVE_SNPRINTF",
+        "BOOST_ERROR_CODE_HEADER_ONLY",
+        "LIBCARLA_IMAGE_WITH_PNG_SUPPORT",
+        "NOMINMAX"
+      ]
+    }
+  ],
+  "version": 4
+}
